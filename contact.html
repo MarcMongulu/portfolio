@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacter Marc Mongulu.">
+    <title>Contact — Marc Mongulu</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/favicon.jpeg?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <script src="js/script.js?v=2" defer></script>
+    <script src="js/contact.js?v=1" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">M<span>.</span> <small>MARC MONGULU</small></a>
+
+    <nav id="navigation">
+        <a href="index.html#work" data-fr="Projets" data-en="Work">Projets</a>
+        <a href="index.html#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </nav>
+
+    <div class="header-right">
+        <a href="https://github.com/MarcMongulu" target="_blank">GITHUB ↗</a>
+        <a href="https://www.linkedin.com/in/marc-mongulu-4aa49737b/" target="_blank">LINKEDIN ↗</a>
+        <button id="language">EN ↗</button>
+    </div>
+</header>
+
+<main>
+    <section class="contact-page">
+        <a href="index.html" class="back-link" data-fr="← RETOUR AU PORTFOLIO" data-en="← BACK TO PORTFOLIO">
+            ← RETOUR AU PORTFOLIO
+        </a>
+
+        <p class="eyebrow">02 / CONTACT</p>
+        <h1 data-fr="Démarrer une <em>discussion.</em>" data-en="Start a <em>conversation.</em>">
+            Démarrer une <em>discussion.</em>
+        </h1>
+
+        <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <!-- Remplace par ta clé Web3Forms -->
+            <input type="hidden" name="access_key" value="TON_ACCESS_KEY_WEB3FORMS">
+            <input type="hidden" name="from_name" value="Portfolio Marc Mongulu">
+            <!-- Champ anti-spam (honeypot) -->
+            <input type="checkbox" name="botcheck" style="display: none;">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="prenom" data-fr="Prénom" data-en="First name">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </div>
+                <div class="form-group">
+                    <label for="nom" data-fr="Nom" data-en="Last name">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email" data-fr="Adresse e-mail" data-en="Email address">Adresse e-mail</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject" data-fr="Objet / Sujet" data-en="Subject">Objet / Sujet</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message" data-fr="Message" data-en="Message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn" data-fr="ENVOYER LE MESSAGE ↗" data-en="SEND MESSAGE ↗">
+                ENVOYER LE MESSAGE ↗
+            </button>
+
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>
