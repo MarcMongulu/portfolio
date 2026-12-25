@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0B">
+  <meta name="description" content="Portfolio de Marc Mongulu — Développement et projets numériques.">
+  <title>Marc Mongulu — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+<main class="container">
+
+  <nav class="navbar">
+    <a href="#" class="logo">MM<span>.</span></a>
+
+    <div class="nav-links">
+      <a href="#home" class="active" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="#projects" data-fr="Projets" data-en="Projects">Projets</a>
+    </div>
+
+    <button id="languageToggle">EN ↗</button>
+  </nav>
+
+  <!-- INTRODUCTION -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+      <p class="eyebrow">KINSHASA, RDC <span>—</span> PORTFOLIO 2026</p>
+
+      <h1>
+        <span data-fr="Salut, moi c'est" data-en="Hello, I'm">Salut, moi c'est</span>
+        <em>Marc.</em>
+      </h1>
+
+      <p class="intro-title"
+         data-fr="Trois choses à savoir sur moi :"
+         data-en="Three things to know about me:">
+        Trois choses à savoir sur moi :
+      </p>
+
+      <ul class="intro-list">
+        <li data-fr="J'aime transformer des idées en applications concrètes."
+            data-en="I enjoy turning ideas into real applications.">
+          J'aime transformer des idées en applications concrètes.
+        </li>
+        <li data-fr="Je m'intéresse au développement logiciel et à la Data Science."
+            data-en="I'm interested in software development and Data Science.">
+          Je m'intéresse au développement logiciel et à la Data Science.
+        </li>
+        <li data-fr="Je construis, j'expérimente et je progresse."
+            data-en="I build, experiment and keep improving.">
+          Je construis, j'expérimente et je progresse.
+        </li>
+      </ul>
+
+      <div class="social-links">
+        <a href="mailto:Marcus.mongulu@gmail.com">Email ↗</a>
+        <a href="https://www.linkedin.com/in/marc-mongulu-4aa49737b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/MarcMongulu" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="portrait">
+      <img src="assets/images/profile.jpg" alt="Marc Mongulu"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="portrait-placeholder">
+        <span>PHOTO</span>
+      </div>
+      <p>01 — MARC MONGULU</p>
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">01 / SELECTED WORK</p>
+        <h2>What's <em>new?</em></h2>
+      </div>
+
+      <p data-fr="Quelques projets personnels et académiques."
+         data-en="A few personal and academic projects.">
+        Quelques projets personnels et académiques.
+      </p>
+    </div>
+
+    <!-- PROJECT 1 -->
+    <article class="project">
+      <div class="project-visual predixity">
+        <img src="assets/images/predixity.png" alt="PREDIXITY Churn"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="visual-placeholder">
+          <span>PREDIXITY</span>
+          <small>CHURN PREDICTION</small>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">
+          <span>2026</span>
+          <span>DATA / MACHINE LEARNING</span>
+        </div>
+
+        <h3>PREDIXITY Churn</h3>
+
+        <p data-fr="Application de prédiction du désabonnement client, entraînée sur un jeu de données de clients de Vodacom Congo."
+           data-en="Customer churn prediction application, trained on a Vodacom Congo customer dataset.">
+          Application de prédiction du désabonnement client, entraînée sur un jeu de données de clients de Vodacom Congo.
+        </p>
+
+        <div class="project-bottom">
+          <div class="tags">
+            <span>Python</span>
+            <span>XGBoost</span>
+            <span>FastAPI</span>
+            <span>Streamlit</span>
+          </div>
+          <span class="status" data-fr="Non déployé" data-en="Not deployed">Non déployé</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 2 -->
+    <article class="project">
+      <div class="project-visual qr">
+        <img src="assets/images/qr-documents.png" alt="QR Documents"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="visual-placeholder">
+          <span>QR DOCUMENTS</span>
+          <small>DOCUMENT MANAGEMENT</small>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">
+          <span>2026</span>
+          <span>APPLICATION / DOCUMENTS</span>
+        </div>
+
+        <h3>QR Documents</h3>
+
+        <p data-fr="Application de gestion documentaire facilitant l'organisation, le suivi et l'accès aux documents grâce aux QR codes."
+           data-en="Document management application designed to organize, track and access documents using QR codes.">
+          Application de gestion documentaire facilitant l'organisation, le suivi et l'accès aux documents grâce aux QR codes.
+        </p>
+
+        <div class="project-bottom">
+          <div class="tags">
+            <span>Flutter</span>
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>QR Code</span>
+          </div>
+          <span class="status" data-fr="En développement" data-en="In development">En développement</span>
+        </div>
+      </div>
+    </article>
+
+    <p class="future-note"
+       data-fr="D'autres réalisations viendront enrichir cette sélection."
+       data-en="More projects will be added to this collection.">
+      D'autres réalisations viendront enrichir cette sélection.
+    </p>
+
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="footer" id="contact">
+    <div>
+      <p class="eyebrow">02 / CONTACT</p>
+      <h2 data-fr="On reste en contact."
+          data-en="Let's stay in touch.">On reste en contact.</h2>
+      <a class="email" href="mailto:Marcus.mongulu@gmail.com">
+        Marcus.mongulu@gmail.com ↗
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="https://github.com/MarcMongulu" target="_blank">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/marc-mongulu-4aa49737b/" target="_blank">LinkedIn ↗</a>
+      </div>
+      <span>© 2026 MARC MONGULU</span>
+    </div>
+  </footer>
+
+</main>
+</body>
+</html>
