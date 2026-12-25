@@ -562,7 +562,126 @@ button:hover {
 :root[data-theme="light"] .image-placeholder { background: var(--surface); }
 :root[data-theme="light"] .coming { color: #7d7a72; }
 :root[data-theme="light"] .progress i { background: #9a7420; }
+/* Page de contact */
+.contact-page {
+    padding: 70px 6% 90px;
+    max-width: 780px;
+}
 
+.back-link {
+    display: inline-block;
+    font: 10px 'DM Mono', monospace;
+    letter-spacing: 1.5px;
+    color: var(--gray);
+    margin-bottom: 40px;
+}
+
+.contact-page h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 500;
+    letter-spacing: -3px;
+    line-height: 1.05;
+    margin-bottom: 45px;
+}
+
+.contact-page h1 em {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    color: var(--orange);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font: 10px 'DM Mono', monospace;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gray);
+}
+
+.form-group input,
+.form-group textarea {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--text);
+    font: 14px 'DM Sans', sans-serif;
+    padding: 14px 16px;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color .2s;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--orange);
+}
+
+.submit-btn {
+    align-self: flex-start;
+    margin-top: 8px;
+    background: var(--orange);
+    color: var(--bg);
+    border: 0;
+    padding: 15px 28px;
+    font: 10px 'DM Mono', monospace;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: opacity .2s;
+}
+
+.submit-btn:hover:not(:disabled) {
+    opacity: 0.85;
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.form-status {
+    font: 12px 'DM Mono', monospace;
+    min-height: 18px;
+}
+
+.form-status.is-success {
+    color: var(--orange);
+}
+
+.form-status.is-error {
+    color: #e06746;
+}
+
+@media (max-width: 600px) {
+    .contact-page {
+        padding: 48px 20px 68px;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .submit-btn {
+        width: 100%;
+    }
+}
 .header-right #theme { border-left: 1px solid var(--line); padding-left: 20px; }
 
 @media (max-width: 600px) {
