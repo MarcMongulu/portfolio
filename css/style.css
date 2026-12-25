@@ -545,3 +545,26 @@ button:hover {
         gap: 20px;
     }
 }
+
+/* Mode clair (le mode sombre reste celui par défaut) */
+:root { color-scheme: dark; }
+
+:root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f6f4ee;
+    --surface: #e9e6dc;
+    --text: #171714;
+    --gray: #62605a;
+    --line: #dcd8cc;
+    --orange: #4b6800;
+}
+
+:root[data-theme="light"] .image-placeholder { background: var(--surface); }
+:root[data-theme="light"] .coming { color: #7d7a72; }
+:root[data-theme="light"] .progress i { background: #9a7420; }
+
+.header-right #theme { border-left: 1px solid var(--line); padding-left: 20px; }
+
+@media (max-width: 600px) {
+    .header-right #theme { border-left: 0; padding-left: 0; }
+}
