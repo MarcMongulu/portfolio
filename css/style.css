@@ -682,6 +682,11 @@ button:hover {
         width: 100%;
     }
 }
+.arrow {
+    font-family: 'DM Mono', monospace;
+    font-variant-emoji: text;
+    display: inline-block;
+}
 .header-right #theme { border-left: 1px solid var(--line); padding-left: 20px; }
 
 @media (max-width: 600px) {
