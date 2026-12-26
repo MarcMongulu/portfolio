@@ -382,7 +382,10 @@ h3 em {
     font-size: 12px;
 }
 
-.future-note::first-letter { color: var(--orange); }
+.future-note .arrow {
+    color: var(--orange);
+    margin-right: 6px;
+}
 
 .contact {
     padding: 85px 6% 25px;
